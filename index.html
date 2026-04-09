@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Trust CFW | الرئيسية
+    </title>
+    <meta
+      name="description"
+      content="سيرفر Trust CFW للرول بلاي — أفضل تجربة في الشرق الأوسط"
+    />
+    <meta property="og:title" content="Trust CFW — ترست" />
+    <meta
+      property="og:description"
+      content="سيرفر ترست للرول بلاي في الشرق الأوسط"
+    />
+    <meta property="og:image" content="/assest/trustLogo.png" />
+    <link rel="icon" href="/assest/trustLogo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Bebas+Neue&family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar" id="mainNav">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-brand">
+          <img src="/assest/trustLogo.png" alt="Trust CFW" />
+          <span class="brand-text">TRUST<em>.</em>CFW</span>
+        </a>
+
+        <div id="navbarNav" class="navbar-nav-wrapper">
+          <div class="nav-links-group">
+            <a href="/" class="nav-link"
+              ><i class="fas fa-home"></i> الرئيسية</a
+            >
+            <a
+              href="/rules"
+              class="nav-link"
+              id="rulesNav"
+              style="display: none"
+              ><i class="fas fa-balance-scale"></i> القوانين</a
+            >
+            <a
+              href="/apply"
+              class="nav-link"
+              id="applyNav"
+              style="display: none"
+              ><i class="fas fa-paper-plane"></i> التقديم</a
+            >
+            <a
+              href="/streamers"
+              class="nav-link"
+              id="streamersNav"
+              style="display: none"
+              ><i class="fa-regular fa-circle-check"></i> الستريمرز</a
+            >
+          </div>
+
+          <div id="userNav" class="nav-user-pill" style="display: none">
+            <img id="userAvatar" class="nav-avatar" src="" alt="avatar" />
+            <span id="userName" class="nav-username"></span>
+            <button class="nav-logout" onclick="logout()" title="تسجيل الخروج">
+              <i class="fas fa-sign-out-alt"></i>
+            </button>
+          </div>
+
+          <div id="loginNav">
+            <a href="/login" class="btn-nav-login">
+              <i class="fab fa-discord"></i> تسجيل الدخول
+            </a>
+          </div>
+        </div>
+
+        <button class="nav-toggler" id="navToggler" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"b9fabaddc08f4fbdb9a70305dde5b771","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
+
+<section class="hero" id="home">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      ترست  —  TrustCfw
+    </div>
+        <br>
+
+    <h1 class="hero-title" data-text="TRUST">TRU<span class="red">S</span>T</h1>
+    <div class="hero-line"></div>
+    <p class="hero-tagline">
+      <span id="typed"></span><span class="typed-cursor">|</span>
+    </p>
+    <div class="hero-actions">
+      <a href="/login"   class="btn btn-primary"   id="heroLoginBtn" style="display:none"><i class="fab fa-discord"></i> تسجيل الدخول</a>
+      <a href="/apply"   class="btn btn-primary"   id="heroApplyBtn" style="display:none"><i class="fas fa-paper-plane"></i> قدّم الآن</a>
+      <a href="/rules"   class="btn btn-secondary" id="heroRulesBtn" style="display:none"><i class="fas fa-book"></i> القوانين</a>
+      <a href="/discord" class="btn btn-discord"><i class="fab fa-discord"></i> الديسكورد</a>
+    </div>
+  </div>
+  <div class="hero-scroll">SCROLL</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="stats-section">
+  <div class="stats-grid">
+    <div class="stat-item reveal">
+      <span class="stat-num" data-count="150" data-suffix="+">0</span>
+      <span class="stat-label">لاعب بذات الوقت</span>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <span class="stat-num" data-count="24" data-suffix="h">0</span>
+      <span class="stat-label">دعم فني متواجد</span>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <span class="stat-num" data-count="50" data-suffix="+">0</span>
+      <span class="stat-label">ستريمر موثق</span>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <span class="stat-num" data-count="100" data-suffix="%">0</span>
+      <span class="stat-label">رضا اللاعبين</span>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section" id="about">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-label">مجتمع ترست</div>
+      <h2 class="section-title">من نحن؟</h2>
+      <p class="section-desc">مجتمع ترست هو مجتمع حيوي يجمع اللاعبين من جميع أنحاء العالم العربي. نؤمن بأن ترست ليس مجرد مدينة بل خطوة نحو النجاح   — وهنا نصنع أفضل تجارب الرول بلاي.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="info-card reveal reveal-delay-1">
+        <div class="card-icon"><i class="fab fa-discord"></i></div>
+        <h3>الديسكورد</h3>
+        <p>سيرفر الدسكورد الرسمي الخاص للمدينة يمكنك من خلاله التواصل مع الدعم الفني</p>
+        <a href="/discord" class="btn btn-discord" style="font-size:.83rem;padding:9px 20px"><i class="fab fa-discord"></i> انضم الآن</a>
+      </div>
+      <div class="info-card reveal reveal-delay-2">
+        <div class="card-icon"><i class="fas fa-balance-scale"></i></div>
+        <h3>القوانين</h3>
+        <p>قوانين مدروسة تضمن متعة عادلة واحترام متبادل بين جميع اللاعبين.</p>
+        <a href="/rules" class="btn btn-secondary" style="font-size:.83rem;padding:9px 20px"><i class="fas fa-book"></i> اطلع على القوانين</a>
+      </div>
+      <div class="info-card reveal reveal-delay-3">
+        <div class="card-icon"><i class="fas fa-paper-plane"></i></div>
+        <h3>التقديم</h3>
+        <p>قدّم طلبك للانضمام إلى مجتمع ترست وابدأ رحلة الرول بلاي الحقيقي.</p>
+        <a href="/apply" class="btn btn-primary"    id="applyCardBtn" style="font-size:.83rem;padding:9px 20px;display:none"><i class="fas fa-paper-plane"></i> قدّم الآن</a>
+        <a href="/login" class="btn btn-primary"    id="loginCardBtn" style="font-size:.83rem;padding:9px 20px"><i class="fas fa-key"></i> سجّل للتقديم</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section supporters-section" id="supporters">
+  <div class="section-inner reveal">
+    <div class="section-label">ترست</div>
+    <h2 class="section-title">داعمين المدينة</h2>
+  </div>
+  <div class="supporters-wrap">
+    <button class="scroll-btn prev" id="prevBtn" style="display:none"><i class="fas fa-chevron-right"></i></button>
+    <button class="scroll-btn next" id="nextBtn" style="display:none"><i class="fas fa-chevron-left"></i></button>
+    <div class="supporters-grid" id="supportersGrid">
+      <div class="supporter-card" data-rank="2">
+        <div class="supporter-avatar"><img src="/assest/trustLogo.png" alt="المركز الثاني" draggable="false"></div>
+        <div class="supporter-name">المركز الثاني</div>
+      </div>
+      <div class="supporter-card first-place" data-rank="1">
+        <span class="crown">
+          <svg width="36" height="26" viewBox="0 0 36 26" fill="none">
+            <path d="M7.5 18L3 6L14.5 14L18 3L21.5 14L33 6L28.5 18H7.5Z" fill="#F7D774" stroke="#d4af37" stroke-width="2"/>
+            <circle cx="18" cy="3" r="2.2" fill="#fff39b" stroke="#fad265" stroke-width="1.2"/>
+            <circle cx="3"  cy="6" r="2"   fill="#fff39b" stroke="#fad265" stroke-width="1"/>
+            <circle cx="33" cy="6" r="2"   fill="#fff39b" stroke="#fad265" stroke-width="1"/>
+          </svg>
+        </span>
+        <div class="supporter-avatar"><img src="https://files.kick.com/images/user/16413348/profile_image/conversion/299bbbcf-064b-4eeb-9343-af88cb3b7130-fullsize.webp" alt="المركز الأول" draggable="false"></div>
+        <div class="supporter-name">AL_3OTAIBI</div>
+      </div>
+      <div class="supporter-card" data-rank="3">
+        <div class="supporter-avatar"><img src="/assest/trustLogo.png" alt="المركز الثالث" draggable="false"></div>
+        <div class="supporter-name">المركز الثالث</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.orb{position:absolute;border-radius:50%;pointer-events:none;filter:blur(80px)}
+.orb1{width:700px;height:700px;background:radial-gradient(circle,rgba(212,43,49,.16) 0%,transparent 65%);top:-150px;left:50%;transform:translateX(-50%);animation:orbf1 7s ease-in-out infinite alternate}
+.orb2{width:320px;height:320px;background:radial-gradient(circle,rgba(212,43,49,.1) 0%,transparent 70%);bottom:0;left:15%;animation:orbf2 9s ease-in-out infinite alternate}
+.orb3{width:240px;height:240px;background:radial-gradient(circle,rgba(160,80,255,.05) 0%,transparent 70%);top:25%;right:12%;animation:orbf1 6s 1s ease-in-out infinite}
+@keyframes orbf1{from{transform:translateX(-50%) scale(1);opacity:.7}to{transform:translateX(-50%) scale(1.18);opacity:1}}
+@keyframes orbf2{from{transform:scale(1) translate(0,0)}to{transform:scale(1.25) translate(24px,-24px)}}
+</style>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="/assest/trustLogo.png" alt="Trust CFW">
+        <p>سيرفر Trust CFW للرول بلاي — نحو أفضل تجربة في الشرق الأوسط.</p>
+      </div>
+      <div class="footer-links">
+        <h4>التنقل</h4>
+        <ul>
+          <li><a href="/">الرئيسية</a></li>
+          <li><a href="/rules">القوانين</a></li>
+          <li><a href="/apply">التقديم</a></li>
+          <li><a href="/discord">الديسكورد</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>التواصل</h4>
+        <ul>
+          <li><a href="/discord" target="_blank"><i class="fab fa-discord"></i> Discord</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 <em>Trust CFW</em> — Powered by Trust Developers</p>
+      <p class="footer-copy">FiveM Roleplay Server</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.CONFIG = {
+  CLIENT_ID: "1478473331945505011",
+  REDIRECT_URI: "https://trustcfw.co"
+};
+</script>
+<script src="/js/main.js"></script>
+<script src="/js/supporters.js"></script>
+<script src="/js/ui.js"></script>
+</body>
+</html>
+
